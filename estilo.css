@@ -1,0 +1,11 @@
+.imagem{
+    background-color: rgb(228, 88, 165);
+    float: left;
+    width: 32%;
+    height: 600px;
+    padding: 10px;
+    align-items: center;
+    text-align: center;
+    text-justify: auto;
+    font-size: larger;
+}
